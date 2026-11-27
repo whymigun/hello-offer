@@ -1,0 +1,9 @@
+# 哈喽offer~ 运行环境要求
+#
+# 本项目是 TypeScript / React 的 Chrome 扩展，不是 Python 项目。
+# JavaScript 依赖请使用 package.json 安装：npm install
+# 本文件仅记录运行所需的最低环境，方便查看。
+
+node >= 20
+npm >= 10
+chrome >= 114

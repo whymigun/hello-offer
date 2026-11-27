@@ -1,0 +1,31 @@
+<svg viewBox="0 0 128 128" width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgB2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9b3d"/><stop offset="1" stop-color="#ffc76b"/>
+    </linearGradient>
+    <clipPath id="squircle2"><rect x="2" y="2" width="124" height="124" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#squircle2)">
+    <rect x="2" y="2" width="124" height="124" rx="30" fill="url(#bgB2)"/>
+    <circle cx="18" cy="14" r="42" fill="#ffffff" opacity="0.12"/>
+    <path d="M87 43 q2 10 -11 14 l4 -15 Z" fill="#ffffff"/>
+    <rect x="14" y="10" width="88" height="34" rx="17" fill="#ffffff"/>
+    <circle cx="44" cy="27" r="4.4" fill="#e8590c"/>
+    <circle cx="57" cy="27" r="4.4" fill="#e8590c"/>
+    <circle cx="70" cy="27" r="4.4" fill="#e8590c"/>
+    <ellipse cx="61" cy="128" rx="40" ry="28" fill="#ffffff"/>
+    <path d="M88 112 Q102 92 104 74" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round"/>
+    <path d="M33 78 L24 40 L59 60 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M34 72 L28 49 L49 62 Z" fill="#ffc2d4"/>
+    <path d="M89 78 L98 40 L63 60 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M88 72 L94 49 L73 62 Z" fill="#ffc2d4"/>
+    <circle cx="61" cy="88" r="34" fill="#ffffff"/>
+    <circle cx="105" cy="63" r="11.5" fill="#ffffff"/>
+    <ellipse cx="105" cy="66" rx="5" ry="3.8" fill="#ffc2d4"/>
+    <circle cx="48" cy="88" r="4.6" fill="#333a4f"/>
+    <circle cx="74" cy="88" r="4.6" fill="#333a4f"/>
+    <ellipse cx="39" cy="97" rx="4.6" ry="3" fill="#ffb3c7" opacity="0.9"/>
+    <ellipse cx="83" cy="97" rx="4.6" ry="3" fill="#ffb3c7" opacity="0.9"/>
+    <path d="M56 99 q5 5 10 0" fill="none" stroke="#333a4f" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
